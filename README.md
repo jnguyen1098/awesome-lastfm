@@ -114,6 +114,7 @@
 - [Lastly](https://github.com/ni5arga/Lastly) - Last.fm stats for your GitHub readme
 - [lastfm-dl](https://github.com/shukriadams/lastfm-dl) - Downloads scrobble history from lastfm.
 - [Lyrimuse](https://github.com/Yudaotor/lyrimuse) - free, open-source macOS menu bar app that scrobbles what you play in Apple Music, Spotify, YouTube Music in the browser and other players, with a built-in listening profile (totals, top charts, yearly heatmap) and word-synced desktop lyrics.
+- [lastfm2lb](https://github.com/bsw1223good/lastfm2lb) - Browser-only checker that finds recognized Last.fm API patterns in your code and suggests ListenBrainz or MusicBrainz alternatives.
 
 ## Other Lists Like This
 
