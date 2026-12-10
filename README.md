@@ -115,6 +115,7 @@
 - [lastfm-dl](https://github.com/shukriadams/lastfm-dl) - Downloads scrobble history from lastfm.
 - [Lyrimuse](https://github.com/Yudaotor/lyrimuse) - free, open-source macOS menu bar app that scrobbles what you play in Apple Music, Spotify, YouTube Music in the browser and other players, with a built-in listening profile (totals, top charts, yearly heatmap) and word-synced desktop lyrics.
 - [lastfm2lb](https://github.com/bsw1223good/lastfm2lb) - Browser-only checker that finds recognized Last.fm API patterns in your code and suggests ListenBrainz or MusicBrainz alternatives.
+- [zig~zag](https://www.zig-zag.fm/) - free web app for discovering music by sailing a map of over 3 million Discogs releases, laid out by similarity and coloured by style; plays what you land on from YouTube and scrobbles it to Last.fm (free account required)
 
 ## Other Lists Like This
 
