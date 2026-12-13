@@ -22,6 +22,8 @@
   Completely free.
 - [Vinyl Scrobbler](https://vinylscrobbler.com/) - a scrobbler built specifically for vinyl listeners. Scrobbling is free and unlimited, extra features available on a Premium plan.
 - [Universal Scrobbler](https://www.universalscrobbler.com/) - tool for manual scrobbling of Last.fm songs. Paid.
+- [OmniScrobbler](https://github.com/smresponsibilities/omniscrobbler) - Open-source browser extension with an opt-in YouTube Music observation pilot and explicitly authorized Last.fm submissions (source build; live verification pending).
+
 
 ## Collage Makers
 
