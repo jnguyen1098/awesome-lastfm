@@ -40,6 +40,7 @@
 - [Riffology](https://lastfm.riffology.co) - Collage generator for albums, artists and uses multiple sources to fetch unknown album art
 - [SonicPrint](https://sonicprint.art) - generate customizable Last.fm
   album collages and Instagram stories with editable covers and grid sizes
+  - [SolTape](https://soltape.com) - free zero-login Last.fm personal music charts (weekly/daily SolScore & Plays), Honors Hall, and [2026 Wrapped](https://soltape.com/wrapped/2026) editorial poster & 5x5–20x20 HD album wall generator with native CJK font support
 
 ## Word Cloud Makers
 
