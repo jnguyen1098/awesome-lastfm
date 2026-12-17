@@ -97,6 +97,7 @@
   to another user on Last.fm
 - [Last.fm Iceberg chart generator](https://lastfm-iceberg.dawdle.space/) - find non-mainstream artists among your favorite
 - [Music Taste Atlas](https://music-taste-atlas.vercel.app/) - map your artists by country and genre
+- [Whohears](https://www.whohears.com/) - hear tracks your Last.fm friends play that you never have, plus compatibility, mainstream and iceberg tools; free, no account
 
 ## Discord Bots
 
