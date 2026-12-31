@@ -74,6 +74,7 @@
   in the form of a colourful graph
 - [Nicholast.fm](https://nicholast.fm/) - analyze monthly/yearly top stats as
   well as recommend tracks and artists
+- [Runout](https://github.com/Kamel21211/runout) - open-source desktop app for Windows, macOS and Linux that keeps your listening history in a local database; imports Last.fm CSV exports, and direct sync needs Last.fm Pro
 - [Scatter.FM](https://scatterfm.markhansen.co.nz/) - visualize your history in
   the form of a graph, by artist
 - [Timewhizzs](https://timewhizzs.net/) - generate charts based on minutes
