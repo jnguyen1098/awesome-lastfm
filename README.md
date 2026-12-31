@@ -131,7 +131,7 @@
 
 ## Contribute
 
-Contributions welcome! First, read [contribution guidelines](contributing.md).
+Contributions welcome! First, read [contribution guidelines](CONTRIBUTING.md).
 
 ## Credits
 
